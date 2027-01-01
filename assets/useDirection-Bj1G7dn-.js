@@ -1,0 +1,1 @@
+import{Et as e,O as t}from"./Primitive-71ZfBiGl.js";import{s as n}from"./useTriggerId-D9wa0-Ab.js";function r(r){let i=n({dir:e(`ltr`)});return t(()=>r?.value||i.dir?.value||`ltr`)}export{r as t};

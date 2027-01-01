@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="referrer" content="no-referrer">
+  <title>围桌 · DiceFrame 好友直连</title>
+  <link rel="icon" href="./v2-assets/favicon.svg" type="image/svg+xml">
+  <script type="module" crossorigin src="./assets/index-DXu0Sfg5.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CXiikH7F.css">
+</head>
+<body>
+<div id="gate">
+ <header>
+  <div class="brand"><svg width="38" height="42" viewBox="0 0 40 44" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M20 2L38 12V32L20 42L2 32V12Z M20 2L33 29H7ZM2 12L20 16L38 12M2 32L7 29L20 42L33 29L38 32M20 16L7 29M20 16L33 29"/></svg>DiceFrame<span>围桌</span></div>
+  <button id="help" type="button"><span aria-hidden="true">?</span> 连接帮助</button>
+ </header>
+ <main>
+  <div class="story">
+   <div class="eyebrow"><i></i> 好友直连 <i></i></div>
+   <h1 id="headline">加入好友的冒险</h1>
+   <p id="hint">粘贴房主发来的席位口令，或用口令生成邀请链接。</p>
+  </div>
+  <section id="ticket" aria-label="席位邀请">
+   <div id="entry">
+    <label for="code">直连口令或邀请链接</label>
+    <textarea rows="2" id="code" placeholder="DFD1-…" spellcheck="false" autocapitalize="off" autocomplete="off" maxlength="10000"></textarea>
+   </div>
+   <div id="seat" hidden>
+    <div class="row"><span>邀请席位</span><strong id="actor"></strong></div>
+    <div class="row"><span>有效期至</span><time id="expiry"></time></div>
+   </div>
+   <p id="msg" role="status" aria-live="polite"></p>
+   <div class="actions">
+    <button id="enter" class="primary">加入房间</button>
+    <button id="share">复制邀请链接</button>
+   </div>
+   <div id="manual" hidden><label for="link">长按或全选复制以下链接</label><textarea rows="2" readonly id="link"></textarea></div>
+   <p class="fine" id="note">口令只在此设备解析。请勿填写服务器密码或密钥。</p>
+   <button id="change" class="sub" hidden>更换口令</button>
+  </section>
+ </main>
+ <footer><span>DiceFrame · 好友直连版</span><a href="./source.zip" download>源代码 · AGPLv3</a></footer>
+ <dialog id="tips" aria-labelledby="tipsTitle">
+  <h2 id="tipsTitle">连接帮助</h2>
+  <h3>房主如何邀请？</h3>
+  <p>在对局的队伍面板打开「邀请好友」，选择「好友直连（免公网）」并开启直连。可直接复制每个席位的邀请链接。若只显示「复制口令」，将 DFD1 口令粘贴到此页，再点「复制邀请链接」。请每人单独发一条。</p>
+  <h3>为什么进不去？</h3>
+  <p>请房主保持游戏页和 SSH 连接开启。请用系统浏览器打开完整链接，如果聊天软件截断链接，也可以单独粘贴口令。若网络阻止直连，请换用其他网络，或让房主换一批节点后重新邀请。</p>
+  <h3>谁能看到我的信息？</h3>
+  <p>仅向认识的朋友分享链接。加入后，设备会通过信令节点与房主配对，双方及网络服务可能看到彼此的网络地址。关闭当前标签页即可清除本页保存的直连会话。</p>
+  <form method="dialog"><button class="primary">知道了</button></form>
+ </dialog>
+</div>
+<div id="app" hidden></div>
+</body>
+</html>
