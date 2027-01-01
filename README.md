@@ -20,3 +20,13 @@ python make_pages.py
 ```
 
 Pages 构建结果位于同级目录 diceframe-table，使用相对资源路径。也可直接将 static-shared 中下载的原图复制到 static-v3/v2-assets，把 LICENSE 和 source.zip 一起放在 static-v3。请使用独立的 HTTPS 源托管。无需在站点保存房主地址、访问令牌、API 配置、游戏数据或直连口令。
+
+## 单文件版本
+
+使用上述命令构建后，将 vite.guest.ts 复制到 frontend-v3，在该子目录执行
+
+    node node_modules/vite/bin/vite.js build --config vite.guest.ts
+    cd ..
+    python publish_player.py
+
+所有游戏脚本与样式均内嵌于 index.html，进入房间时无需再从托管站点请求 JavaScript。网络配对与实时通信依赖浏览器和双方网络。
