@@ -29,4 +29,4 @@ Pages 构建结果位于同级目录 diceframe-table，使用相对资源路径�
     cd ..
     python publish_player.py
 
-所有游戏脚本与样式均内嵌于 index.html，进入房间时无需再从托管站点请求 JavaScript。网络配对与实时通信依赖浏览器和双方网络。
+玩家版保留中文和英文，插图按需加载。所有游戏脚本与样式均内嵌于 index.html，进入房间时无需再从托管站点请求 JavaScript。网络配对与实时通信依赖浏览器和双方网络。
