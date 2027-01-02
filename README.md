@@ -1,6 +1,6 @@
 # 围桌 · DiceFrame 好友直连版
 
-本项目基于 DiceFrame 前端，按 GNU AGPL v3 发布。完整许可见 LICENSE。修改日期为 2027-01-01。非 DiceFrame 官方站点。
+本项目基于 DiceFrame 前端，按 GNU AGPL v3 发布。完整许可见 LICENSE。修改日期为 2027-01-02。非 DiceFrame 官方站点。
 
 该站点使用浏览器端的好友直连功能。自定义入口文件为 frontend-v3/index.html、table.css、table.ts、tableGuest.ts。直连会话只在当前标签页内保存，修改见 src/peer/store/peerSessionStorage.ts。入口测试位于 src/peer/game/__tests__/guestEntry.spec.ts。网页只提供玩家客户端。房主在自己的 DiceFrame 服务中开启好友直连并按席位邀请。
 
